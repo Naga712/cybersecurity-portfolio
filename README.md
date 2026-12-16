@@ -16,10 +16,10 @@ No package manager or build step is required.
 - `styles.css` — layout, colors, responsive styles and keyboard focus
 - `script.js` — small-screen navigation and automatic copyright year
 
-## Before publishing
+## Keep portfolio details current
 
 - Verify the contact details and profile links are yours and current.
-- Keep skills and projects accurate. Project cards currently describe ideas, not completed work.
+- Goodwork is listed as an active project; the remaining project cards are ideas. Update them as you build and test each project.
 - For each finished project, add a repository link and a README with its purpose, setup, tests, screenshots and lessons learned.
 
 ## Publish with GitHub Pages
